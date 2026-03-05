@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual env
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Builds / binaries
+dist/
+build/
+*.exe
+
+# Secrets
+.env
+
+# Runtime data
+history.json
+
+# OS junk
+.DS_Store
+Thumbs.db
